@@ -11,6 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_SESSION['erreur'] = 'Invalid ID: no row has this number.';
         header('Location: formDelete.php');   // redirection (header, slide XX)
         exit;
+        
     }
 
     // array_splice removes the element AND reindexes the array, so the

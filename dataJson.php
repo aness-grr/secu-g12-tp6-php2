@@ -7,6 +7,7 @@ $persons = $_SESSION['persons'] ?? [];
 $lignes = count($persons);
 $points = 0;
 foreach ($persons as $p) {
+    
     $points += $p['points'];
 }
 

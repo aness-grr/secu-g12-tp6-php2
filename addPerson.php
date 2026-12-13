@@ -7,6 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Read the fields from $_POST; trim removes surrounding spaces (superglobals, slide XX)
     $nom    = trim($_POST['nom'] ?? '');
     $prenom = trim($_POST['prenom'] ?? '');
+    
     $points = $_POST['points'] ?? '';
 
     // Server-side validation: conditions + is_numeric (conditional statements, slide XX)
