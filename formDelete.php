@@ -1,7 +1,7 @@
 <?php
-// Session (sessions, slide XX)
+// Session (sessions)
 session_start();
-// Possible error message coming from deletePerson.php (slide XX)
+// Possible error message coming from deletePerson.php
 $erreur = $_SESSION['erreur'] ?? '';
 unset($_SESSION['erreur']);
 ?>
@@ -20,7 +20,7 @@ unset($_SESSION['erreur']);
             <p class="error"><?= htmlspecialchars($erreur) ?></p>
         <?php endif; ?>
 
-        <!-- POST form to deletePerson.php, field name="id" (forms, slide XX) -->
+        <!-- POST form to deletePerson.php, field name="id" (forms) -->
         <form action="deletePerson.php" method="post" id="form_container">
             <div class="form_group">
                 <label class="form_label">ID:</label>

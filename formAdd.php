@@ -1,9 +1,9 @@
 <?php
-// Session (sessions, slide XX)
+// Session (sessions)
 session_start();
-// Read a possible error message set by addPerson.php ($_SESSION, slide XX)
+// Read a possible error message set by addPerson.php ($_SESSION)
 $erreur = $_SESSION['erreur'] ?? '';
-unset($_SESSION['erreur']);   // shown only once (unset, slide XX)
+unset($_SESSION['erreur']);   // shown only once (unset)
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -20,7 +20,7 @@ unset($_SESSION['erreur']);   // shown only once (unset, slide XX)
             <p class="error"><?= htmlspecialchars($erreur) ?></p>
         <?php endif; ?>
 
-        <!-- POST form to addPerson.php, fields name="nom", "prenom", "points" (forms, slide XX) -->
+        <!-- POST form to addPerson.php, fields name="nom", "prenom", "points" (forms) -->
         <form action="addPerson.php" method="post" id="form_container">
             <div class="form_group">
                 <label class="form_label">Last name:</label>

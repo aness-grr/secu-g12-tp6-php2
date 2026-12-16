@@ -1,9 +1,9 @@
 <?php
-// Session to read $persons (sessions, slide XX)
+// Session to read $persons (sessions)
 session_start();
 $persons = $_SESSION['persons'] ?? [];
 
-// Recompute $lignes and $points (count + foreach, slide XX)
+// Recompute $lignes and $points (count + foreach)
 $lignes = count($persons);
 $points = 0;
 foreach ($persons as $p) {
@@ -11,7 +11,7 @@ foreach ($persons as $p) {
     $points += $p['points'];
 }
 
-// Encode the 3 variables as JSON with json_encode (JSON, slide XX)
+// Encode the 3 variables as JSON with json_encode (JSON)
 $json = json_encode(
     ['data' => $persons, 'lignes' => $lignes, 'points' => $points],
     JSON_UNESCAPED_UNICODE
@@ -27,7 +27,7 @@ $json = json_encode(
 </head>
 <body>
     <div id="table_container">
-        <!-- Display the JSON (echo + htmlspecialchars, slide XX) -->
+        <!-- Display the JSON (echo + htmlspecialchars) -->
         <pre class="json"><?= htmlspecialchars($json) ?></pre>
         <div id="container_btn">
             <form action="index.php" method="get">

@@ -1,9 +1,9 @@
 <?php
-// Start the session so $persons is kept between pages (sessions, slide XX)
+// Start the session so $persons is kept between pages (sessions)
 session_start();
 
-// Declare the associative array $persons (associative arrays, slide XX)
-// It is initialised only once; afterwards it lives in $_SESSION (isset, slide XX)
+// Declare the associative array $persons (associative arrays)
+// It is initialised only once; afterwards it lives in $_SESSION (isset)
 if (!isset($_SESSION['persons'])) {
     $_SESSION['persons'] = [
         ['nom' => 'nom-1', 'prenom' => 'prenom-1', 'points' => 5],
@@ -13,10 +13,10 @@ if (!isset($_SESSION['persons'])) {
 }
 $persons = $_SESSION['persons'];
 
-// Number of rows using count (built-in functions, slide XX)
+// Number of rows using count (built-in functions)
 $lignes = count($persons);
 
-// Total points computed with a foreach loop (loops, slide XX)
+// Total points computed with a foreach loop (loops)
 $points = 0;
 foreach ($persons as $p) {
     $points += $p['points'];
@@ -44,12 +44,12 @@ foreach ($persons as $p) {
             </thead>
             <tbody>
                 <?php
-                // Rows generated dynamically with foreach on key/value (loops, slide XX)
+                // Rows generated dynamically with foreach on key/value (loops)
                 // The row number is recomputed on every display: $i + 1
                 foreach ($persons as $i => $p) {
                     echo '<tr class="row">';
                     echo '<td class="col_number">' . ($i + 1) . '</td>';
-                    // htmlspecialchars prevents HTML injection (security, slide XX)
+                    // htmlspecialchars prevents HTML injection (security)
                     echo '<td class="col_text">' . htmlspecialchars($p['nom']) . '</td>';
                     echo '<td class="col_text">' . htmlspecialchars($p['prenom']) . '</td>';
                     echo '<td class="col_number">' . (int)$p['points'] . '</td>';
@@ -60,14 +60,14 @@ foreach ($persons as $p) {
             </tbody>
         </table>
 
-        <!-- Summary: ids p1, p2, p3 as in TP4 (short echo tag, slide XX) -->
+        <!-- Summary: ids p1, p2, p3 as in TP4 (short echo tag) -->
         <div id="container_summary">
             <p id="p1"><?= $lignes ?> line(s)</p>
             <p id="p2"></p>
             <p id="p3">Total point(s)= <?= $points ?></p>
         </div>
 
-        <!-- Each button is a small GET form that opens another page (forms, slide XX) -->
+        <!-- Each button is a small GET form that opens another page (forms) -->
         <div id="container_btn">
             <form action="dataJson.php" method="get"><button id="btn_console" class="btn-consol" type="submit">Console Table</button></form>
             <form action="formDelete.php" method="get"><button id="btn_del" class="btn-del" type="submit">Delete</button></form>
